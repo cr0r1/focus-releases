@@ -4,18 +4,18 @@
         <title>Mises à jour de Focus</title>
         <description>Les dernières mises à jour pour l'application Focus.</description>
         <item>
-            <title>Focus 1.0.1 (Build 69)</title>
-            <sparkle:version>69</sparkle:version>
+            <title>Focus 1.0.1 (Build 70)</title>
+            <sparkle:version>70</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <pubDate>Wed, 09 Dec 2026 08:44:07 +0000</pubDate>
-            <sparkle:releaseNotesLink>https://github.com/cr0r1/focus-releases/releases/tag/v1.0.1-69</sparkle:releaseNotesLink>
+            <pubDate>Thu, 10 Dec 2026 15:08:17 +0000</pubDate>
+            <sparkle:releaseNotesLink>https://github.com/cr0r1/focus-releases/releases/tag/v1.0.1-70</sparkle:releaseNotesLink>
             
-            <enclosure url="https://github.com/cr0r1/focus-releases/releases/download/v1.0.1-69/Focus.zip"
-                       sparkle:version="69"
+            <enclosure url="https://github.com/cr0r1/focus-releases/releases/download/v1.0.1-70/Focus.zip"
+                       sparkle:version="70"
                        sparkle:shortVersionString="1.0.1"
-                       length="33541663"
+                       length="33668217"
                        type="application/octet-stream"
-                       sparkle:edSignature="p38aY/s1SlIzAoBgdxPdQG6zViqArTrlpYKYC0pBrMFPN8AXaMfs03i6SPdxWhNUaGuK/2neV5yvNb89MzapDg==" />
+                       sparkle:edSignature="Dfc7cIBhyaqftGE9xT40+3W5WRzR+rvNVOYnJYymeQkakV1YX0UQHp9VeaAPNqnsisUWQOKrSvGhtVIdeIXoBw==" />
         </item>
     </channel>
 </rss>
